@@ -1,11 +1,12 @@
 
-# 🏛️ Missão TRE - Sistema de Consulta Eleitoral
+# Missão TRE - Sistema de Consulta Eleitoral
 
-Sistema full stack desenvolvido para consulta eleitoral (Polos, Zonas, Municípios e Seções Eleitorais) e gerenciamento de usuários.
-
+Sistema full stack desenvolvido para consulta eleitoral (Polos, Zonas, Municípios, Seções Eleitorais e gerenciamento de usuários).
+Esse projeto foi desenvolvido para fins de aprendizado e demonstração de habilidades técnicas, não sendo destinado a 
+uso de produção, mas sim como um laboratório do estágio de desenvolvimento de sistemas do TRE (Tribunal Regional Eleitoral) do estado de Pernambuco.
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ### Backend
 * **Java 21**
@@ -22,7 +23,7 @@ Sistema full stack desenvolvido para consulta eleitoral (Polos, Zonas, Municípi
 
 ---
 
-## 🚀 Como Executar o Projeto
+## Como Executar o Projeto
 
 ### Pré-requisitos
 * Java 21 JDK instalado
@@ -65,14 +66,29 @@ npm run dev
 ```
 Acesse a aplicação no navegador em `http://localhost:5173`.
 
+### 4. Executando Testes Frontend
+No diretório `frontend`:
+```bash
+npm run test
+``` 
+* Este comando executa os testes automatizados utilizando o Playwright.
+
+Modo de test com interface UI para visualização dos testes.
+```bash
+npx playwright test --ui
+
+```
+* Este comando abre a interface do Playwright Test Runner, permitindo visualizar e interagir com os testes de forma mais intuitiva para melhor vizualização e depuração.
+
+
 ---
 
-## 📋 Funcionalidades
+## Funcionalidades
 * **Painel Geral (Home):** Dashboard com totalizadores em tempo real de Zonas, Municípios, Seções e Polos.
 * **Consulta de Zonas:** Busca por número da zona com paginação de municípios e seções associadas.
 * **Consulta de Municípios:** Busca por código TSE com indicação do polo e zonas vinculadas.
 * **Consulta de Seções:** Filtro cruzado inteligente por Município e Zona com paginação e busca detalhada.
 * **Consulta de Polos:** Busca por número do polo e listagem de cidades da regional.
 * **Cadastro de Usuários:** Criação e listagem de operadores com validação de CPF e formulários.
-=======
+
 

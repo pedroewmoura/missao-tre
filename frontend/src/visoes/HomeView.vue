@@ -49,7 +49,7 @@ onMounted(async () => {
 <template>
   <main class="page-container">
     <header class="header-section">
-      <h1>Bem-vindos ao Sistema de Zonas Eleitorais</h1>
+      <h1>Bem-vindos ao Sistema de Consultas Eleitorais</h1>
       <p> selecione uma das opções  
         do menu para consultar as informações
         das zonas, municípios, seções, polos ou cadastrar usuários.

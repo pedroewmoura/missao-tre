@@ -1,7 +1,7 @@
 
 # Missão TRE - Sistema de Consulta Eleitoral
 
----
+
 
 Sistema full stack desenvolvido para consulta eleitoral (Polos, Zonas, Municípios, Seções Eleitorais e gerenciamento de usuários).
 Esse projeto foi desenvolvido para fins de aprendizado e demonstração de habilidades técnicas, não sendo destinado a 

@@ -1,10 +1,12 @@
 
 # Missão TRE - Sistema de Consulta Eleitoral
 
+---
+
 Sistema full stack desenvolvido para consulta eleitoral (Polos, Zonas, Municípios, Seções Eleitorais e gerenciamento de usuários).
 Esse projeto foi desenvolvido para fins de aprendizado e demonstração de habilidades técnicas, não sendo destinado a 
 uso de produção, mas sim como um laboratório do estágio de desenvolvimento de sistemas do TRE (Tribunal Regional Eleitoral) do estado de Pernambuco.
----
+
 
 ## Tecnologias Utilizadas
 

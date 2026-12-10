@@ -1,0 +1,23 @@
+{
+  "name": "missao_tre",
+  "version": "1.0.0",
+  "description": "Sistema full stack desenvolvido para consulta eleitoral (Polos, Zonas, Municípios e Seções Eleitorais) e gerenciamento de usuários.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pedroewmoura/missao-tre.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pedroewmoura/missao-tre/issues"
+  },
+  "homepage": "https://github.com/pedroewmoura/missao-tre#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6"
+  }
+}
